@@ -1,0 +1,101 @@
+{
+  "publisher": {
+    "name": "Chrysaliide Solutions",
+    "signature": "by Zaltissi",
+    "site": "https://chrysaliide.com/"
+  },
+  "apps": [
+    {
+      "id": "subwave",
+      "name": "SubWaves",
+      "icon": "assets/icons/subwave-icon-v2.png",
+      "package": "com.chrysaliide.subwave",
+      "category": {
+        "fr": "Outils",
+        "en": "Tools"
+      },
+      "privacyUrl": "https://chrysaliide.com/subwave/confidentialite.html",
+      "guideUrl": "https://chrysaliide.com/subwave/mode-emploi.html",
+      "updatePath": {
+        "fr": "À propos → Vérifier les mises à jour",
+        "en": "About → Check for updates"
+      },
+      "tags": {
+        "fr": [
+          "Gratuit",
+          "Sans publicité",
+          "Français"
+        ],
+        "en": [
+          "Free",
+          "No ads",
+          "French"
+        ]
+      },
+      "description": {
+        "fr": "SubWaves bascule automatiquement le Mode Avion, le Wi-Fi et le Bluetooth à l'entrée et à la sortie de votre domicile, ou sur commande (bouton et widget). Gratuit, sans publicité, à télécharger sur chrysaliide.com.",
+        "en": "SubWaves automatically switches Airplane mode, Wi-Fi and Bluetooth when you arrive home and when you leave, or on demand (button and widget). Free, no ads, available to download on chrysaliide.com."
+      },
+      "latest": {
+        "versionName": "1.0.3",
+        "versionCode": 4,
+        "date": "2026-12-07",
+        "apkUrl": "https://chrysaliide.com/subwave/dl.php?f=SubWave-v1.0.3.apk",
+        "sizeBytes": 13249025,
+        "sha256": "5029eb39644833901cd93bb73a98764dc8fe42bca6c42204d3786f74cb1444fb",
+        "minSdk": 24,
+        "android": "Android 7.0+",
+        "changelog": {
+          "fr": [
+            "Icône de l'application corrigée."
+          ],
+          "en": [
+            "App icon fixed."
+          ]
+        }
+      },
+      "history": [
+        {
+          "versionName": "1.0.2",
+          "versionCode": 3,
+          "date": "2026-12-07",
+          "apkUrl": "https://chrysaliide.com/subwave/dl.php?f=SubWave-v1.0.2.apk",
+          "sizeBytes": 12924905,
+          "sha256": "94ccec2ddc60257f352aa8cebd71a1bf28560175d5452298d9981c0f2b665d51",
+          "minSdk": 24,
+          "android": "Android 7.0+",
+          "changelog": {
+            "fr": [
+              "Nouvelle icône."
+            ],
+            "en": [
+              "New icon."
+            ]
+          }
+        },
+        {
+          "versionName": "1.0.1",
+          "versionCode": 2,
+          "date": "2026-12-04",
+          "apkUrl": "https://chrysaliide.com/subwave/dl.php?f=SubWave-v1.0.1.apk",
+          "sizeBytes": 12859268,
+          "sha256": "7095c5681a95a9e63e412e91a91922089af2adb7ab12d162aaa5f77b29fd5f69",
+          "minSdk": 24,
+          "android": "Android 7.0+",
+          "changelog": {
+            "fr": [
+              "Première version publiée sur chrysaliide.com.",
+              "Bascule automatique du Mode Avion, du Wi-Fi et du Bluetooth à l'entrée et à la sortie du domicile, ou sur commande (bouton et widget).",
+              "Mises à jour depuis l'appli : À propos → Vérifier les mises à jour."
+            ],
+            "en": [
+              "First version released on chrysaliide.com.",
+              "Automatic switching of Airplane mode, Wi-Fi and Bluetooth when you arrive home and when you leave, or on demand (button and widget).",
+              "In-app updates: About → Check for updates."
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

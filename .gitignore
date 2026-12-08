@@ -1,0 +1,9 @@
+*.apk
+*.aab
+*.bak
+*.orig
+.env
+*.jks
+*.keystore
+*.p12
+*private*.key
