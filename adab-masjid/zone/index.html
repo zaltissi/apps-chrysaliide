@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#061A20">
+<meta name="robots" content="noindex">
+<title>Adab Masjid</title>
+<link rel="icon" href="../icon-512.png">
+<style>
+:root{--night:#061A20;--card:#0B2B2C;--border:#145349;--emerald:#10B981;--gold:#E5C158;--text:#F1F5F9;--dim:#A7C4BC}
+*{box-sizing:border-box}html,body{margin:0;background:var(--night);color:var(--text);font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.5}
+main{max-width:520px;margin:0 auto;padding:28px 18px 40px}
+.logo{display:block;width:96px;height:96px;border-radius:22px;margin:0 auto 14px}
+h1{margin:0;text-align:center;letter-spacing:.12em;font-size:1.9rem;font-weight:900;background:linear-gradient(90deg,var(--gold),var(--emerald));-webkit-background-clip:text;background-clip:text;color:transparent}
+.sub{text-align:center;color:var(--dim);margin:4px 0 22px}
+.card{background:var(--card);border:1px solid var(--border);border-radius:16px;padding:18px;margin:14px 0}
+.mosque{font-size:1.35rem;font-weight:700;color:var(--gold);margin:0 0 6px}
+.meta{color:var(--dim);font-size:.95rem;margin:0}
+.btn{display:block;width:100%;text-align:center;text-decoration:none;font-weight:700;padding:14px 16px;border-radius:12px;margin:10px 0;font-size:1.02rem}
+.btn-main{background:var(--emerald);color:var(--night)}
+.btn-alt{border:1.5px solid var(--gold);color:var(--gold)}
+ol{padding-left:1.2em;margin:.4em 0}li{margin:.35em 0}
+.foot{text-align:center;color:var(--gold);font-size:.9rem;margin-top:26px;opacity:.9}
+.small{color:var(--dim);font-size:.85rem}
+.top{display:flex;justify-content:flex-end;margin-bottom:10px}
+select#lang{background:var(--card);color:var(--text);border:1px solid var(--border);border-radius:10px;padding:6px 10px;font-size:.9rem}
+.reminder{text-align:center;color:var(--dim);font-size:.82rem;margin:18px 6px 0}
+.brand{text-align:center;color:var(--dim);font-size:.8rem;margin:8px 0 0}
+[dir=rtl] ol{padding-left:0;padding-right:1.2em}
+</style>
+</head>
+<body>
+<main>
+  <div class="top"><select id="lang" aria-label="Language"><option value="fr">Français</option><option value="en">English</option><option value="ar">العربية</option><option value="tr">Türkçe</option><option value="id">Bahasa Indonesia</option><option value="ur">اردو</option><option value="bn">বাংলা</option><option value="fa">فارسی</option><option value="de">Deutsch</option><option value="es">Español</option></select></div>
+  <img class="logo" src="../icon-512.png" alt="Adab Masjid">
+  <h1>ADAB MASJID</h1>
+  <p class="sub" data-i18n="subtitle"></p>
+
+  <div class="card">
+    <p class="mosque" id="mosque"></p>
+    <p class="meta" id="meta"></p>
+  </div>
+
+  <a class="btn btn-main" id="open" href="#installer" data-i18n="w_open"></a>
+  <p class="small" style="text-align:center;margin:0" data-i18n="w_open_hint"></p>
+
+  <div class="card" id="installer">
+    <p style="margin-top:0"><strong data-i18n="w_install_t"></strong></p>
+    <ol>
+      <li data-i18n="w_i1"></li>
+      <li data-i18n="w_i2"></li>
+      <li data-i18n="w_i3"></li>
+    </ol>
+    <a class="btn btn-alt" href="../adab-masjid.apk" download data-i18n="w_dl"></a>
+  </div>
+
+  <p class="reminder" data-i18n="adab_reminder"></p>
+  <p class="foot" data-i18n="about_free"></p>
+  <p class="brand">Chrysaliide Solutions · Powered by Zaltissi</p>
+</main>
+<script>
+var I18N={"fr":{"w_open":"Ouvrir dans Adab Masjid","w_open_hint":"Déjà installée ? Ce bouton enregistre la mosquée et passe tout de suite en Mode Avion.","w_install_t":"Pas encore l'application ?","w_i1":"Téléchargez et installez l'APK (Android).","w_i2":"Suivez une seule fois l'activation (localisation, accessibilité).","w_i3":"Reflashez ce QR code : la mosquée est enregistrée, le Mode Avion s'active, puis tout se fait seul aux visites suivantes.","w_dl":"Télécharger l'application (APK)","w_meta":"Mode Avion pendant la prière : {dur} min en semaine, {fri} min le vendredi au maximum. Rayon {r} m.","w_default":"Mosquée","w_h":"Le téléphone en Mode Avion pendant la prière, sans y penser.","w_s1":"À l'entrée, flashez le QR code de la mosquée avec l'appareil photo : Mode Avion immédiat.","w_s2":"Aux visites suivantes, c'est automatique : coupure à l'arrivée, ondes rétablies à la sortie.","w_s3":"Minuterie de sécurité : 20 min en semaine, 75 min le vendredi (Jumu'ah), réglables.","w_dl2":"Télécharger l'application (APK Android)","w_off_t":"Responsables de mosquée","w_off_b":"Dans l'application, enregistrez la mosquée sur place, puis touchez « QR » : l'affiche A4 prête à imprimer se partage en un geste.","w_priv_t":"Confidentialité","w_priv_b":"Pas de compte, pas de publicité, pas de serveur : l'application n'a pas accès à Internet et ne collecte aucune donnée.","subtitle":"Sérénité dans la mosquée","adab_reminder":"Rappel d'Adab : entrons calmement, gardons la voix basse et préservons le recueillement de chacune et chacun.","about_free":"Gratuit · Sans publicité · Zéro donnée collectée"},"en":{"w_open":"Open in Adab Masjid","w_open_hint":"Already installed? This button saves the mosque and switches to Airplane Mode right away.","w_install_t":"Don't have the app yet?","w_i1":"Download and install the APK (Android).","w_i2":"Follow the one-time setup (location, accessibility).","w_i3":"Scan this QR code again: the mosque is saved, Airplane Mode turns on, then everything is automatic on later visits.","w_dl":"Download the app (APK)","w_meta":"Airplane Mode during prayer: {dur} min on weekdays, {fri} min on Fridays at most. Radius {r} m.","w_default":"Mosque","w_h":"Your phone in Airplane Mode during prayer, without thinking about it.","w_s1":"At the entrance, scan the mosque's QR code with your camera: immediate Airplane Mode.","w_s2":"On later visits it is automatic: cut-off on arrival, signals restored on exit.","w_s3":"Safety timer: 20 min on weekdays, 75 min on Fridays (Jumu'ah), adjustable.","w_dl2":"Download the app (Android APK)","w_off_t":"Mosque officials","w_off_b":"In the app, register the mosque on site, then tap \"QR\": the print-ready A4 poster is shared in one gesture.","w_priv_t":"Privacy","w_priv_b":"No account, no ads, no server: the app has no Internet access and collects no data.","subtitle":"Serenity in the mosque","adab_reminder":"Adab reminder: let us enter calmly, keep our voices low and protect everyone's devotion.","about_free":"Free · No ads · Zero data collected"},"ar":{"w_open":"افتح في Adab Masjid","w_open_hint":"مثبّت لديك؟ يسجّل هذا الزر المسجد ويفعّل وضع الطيران فورًا.","w_install_t":"ليس لديك التطبيق بعد؟","w_i1":"نزّل ملف APK (أندرويد) وثبّته.","w_i2":"اتبع التفعيل لمرة واحدة (الموقع، إمكانية الوصول).","w_i3":"امسح رمز QR هذا مجددًا: يُسجَّل المسجد ويُفعَّل وضع الطيران، ثم يصبح كل شيء تلقائيًا في الزيارات التالية.","w_dl":"تنزيل التطبيق (APK)","w_meta":"وضع الطيران أثناء الصلاة: {dur} دقيقة في أيام الأسبوع و{fri} دقيقة يوم الجمعة كحد أقصى. نصف القطر {r} م.","w_default":"مسجد","w_h":"هاتفك في وضع الطيران أثناء الصلاة دون أن تفكر في ذلك.","w_s1":"عند المدخل، امسح رمز QR الخاص بالمسجد بالكاميرا: وضع الطيران فورًا.","w_s2":"في الزيارات التالية يكون الأمر تلقائيًا: قطع عند الوصول واستعادة الاتصالات عند الخروج.","w_s3":"مؤقت أمان: 20 دقيقة في أيام الأسبوع و75 دقيقة يوم الجمعة، قابلة للضبط.","w_dl2":"تنزيل التطبيق (APK لأندرويد)","w_off_t":"مسؤولو المساجد","w_off_b":"في التطبيق، سجّل المسجد في المكان، ثم المس «QR»: يُشارَك الملصق A4 الجاهز للطباعة بلمسة واحدة.","w_priv_t":"الخصوصية","w_priv_b":"بلا حساب، بلا إعلانات، بلا خادم: لا يملك التطبيق وصولًا إلى الإنترنت ولا يجمع أي بيانات.","subtitle":"السكينة في المسجد","adab_reminder":"تذكير بالأدب: لندخل بهدوء، ولنخفض أصواتنا، ولنحفظ خشوع كل أخ وكل أخت.","about_free":"مجاني · بلا إعلانات · لا بيانات تُجمع"},"tr":{"w_open":"Adab Masjid'de aç","w_open_hint":"Zaten yüklü mü? Bu düğme camiyi kaydeder ve hemen Uçak Moduna geçer.","w_install_t":"Uygulama henüz yok mu?","w_i1":"APK'yı indirip yükleyin (Android).","w_i2":"Tek seferlik kurulumu izleyin (konum, erişilebilirlik).","w_i3":"Bu QR kodunu yeniden okutun: cami kaydedilir, Uçak Modu açılır, sonraki ziyaretlerde her şey otomatik olur.","w_dl":"Uygulamayı indir (APK)","w_meta":"Namaz sırasında Uçak Modu: hafta içi en fazla {dur} dk, cuma en fazla {fri} dk. Yarıçap {r} m.","w_default":"Cami","w_h":"Namaz sırasında telefonunuz, düşünmeden Uçak Modunda.","w_s1":"Girişte caminin QR kodunu kamerayla okutun: anında Uçak Modu.","w_s2":"Sonraki ziyaretlerde otomatiktir: varışta kesme, çıkışta sinyallerin geri gelmesi.","w_s3":"Güvenlik zamanlayıcısı: hafta içi 20 dk, cuma 75 dk (Cuma namazı), ayarlanabilir.","w_dl2":"Uygulamayı indir (Android APK)","w_off_t":"Cami yetkilileri","w_off_b":"Uygulamada camiyi yerinde kaydedin, ardından \"QR\"ye dokunun: yazdırmaya hazır A4 afiş tek dokunuşla paylaşılır.","w_priv_t":"Gizlilik","w_priv_b":"Hesap yok, reklam yok, sunucu yok: uygulamanın İnternet erişimi yoktur ve hiçbir veri toplamaz.","subtitle":"Camide huzur","adab_reminder":"Edep hatırlatması: sakin girelim, sesimizi alçak tutalım ve herkesin huşûunu koruyalım.","about_free":"Ücretsiz · Reklamsız · Sıfır veri toplama"},"id":{"w_open":"Buka di Adab Masjid","w_open_hint":"Sudah terpasang? Tombol ini menyimpan masjid dan langsung beralih ke Mode Pesawat.","w_install_t":"Belum punya aplikasinya?","w_i1":"Unduh dan pasang APK (Android).","w_i2":"Ikuti aktivasi satu kali (lokasi, aksesibilitas).","w_i3":"Pindai ulang kode QR ini: masjid tersimpan, Mode Pesawat aktif, lalu semuanya otomatis pada kunjungan berikutnya.","w_dl":"Unduh aplikasi (APK)","w_meta":"Mode Pesawat selama salat: maksimal {dur} mnt hari biasa, {fri} mnt hari Jumat. Radius {r} m.","w_default":"Masjid","w_h":"Ponsel Anda dalam Mode Pesawat selama salat, tanpa perlu memikirkannya.","w_s1":"Di pintu masuk, pindai kode QR masjid dengan kamera: Mode Pesawat langsung aktif.","w_s2":"Pada kunjungan berikutnya otomatis: diputus saat tiba, sinyal dipulihkan saat keluar.","w_s3":"Pengatur waktu pengaman: 20 mnt hari biasa, 75 mnt hari Jumat, dapat diatur.","w_dl2":"Unduh aplikasi (APK Android)","w_off_t":"Pengurus masjid","w_off_b":"Di aplikasi, daftarkan masjid di lokasi, lalu ketuk \"QR\": poster A4 siap cetak dibagikan dalam satu gerakan.","w_priv_t":"Privasi","w_priv_b":"Tanpa akun, tanpa iklan, tanpa server: aplikasi tidak punya akses Internet dan tidak mengumpulkan data.","subtitle":"Ketenangan di masjid","adab_reminder":"Pengingat Adab: mari masuk dengan tenang, pelankan suara, dan jaga kekhusyukan setiap saudara dan saudari.","about_free":"Gratis · Tanpa iklan · Nol data dikumpulkan"},"ur":{"w_open":"Adab Masjid میں کھولیں","w_open_hint":"پہلے سے انسٹال ہے؟ یہ بٹن مسجد کو محفوظ کرتا ہے اور فوراً ایئرپلین موڈ میں چلا جاتا ہے۔","w_install_t":"ابھی ایپ نہیں ہے؟","w_i1":"APK (اینڈرائیڈ) ڈاؤن لوڈ کر کے انسٹال کریں۔","w_i2":"ایک بار فعال کرنے کے مراحل مکمل کریں (لوکیشن، ایکسیسبیلٹی)۔","w_i3":"اس QR کوڈ کو دوبارہ اسکین کریں: مسجد محفوظ ہو جاتی ہے، ایئرپلین موڈ آن ہو جاتا ہے، اور اگلی حاضریوں میں سب کچھ خودکار ہوتا ہے۔","w_dl":"ایپ ڈاؤن لوڈ کریں (APK)","w_meta":"نماز کے دوران ایئرپلین موڈ: ہفتے کے دنوں میں زیادہ سے زیادہ {dur} منٹ اور جمعے کو {fri} منٹ۔ دائرہ {r} میٹر۔","w_default":"مسجد","w_h":"نماز کے دوران آپ کا فون ایئرپلین موڈ میں، بغیر سوچے۔","w_s1":"داخلی دروازے پر مسجد کا QR کوڈ کیمرے سے اسکین کریں: فوراً ایئرپلین موڈ۔","w_s2":"اگلی حاضریوں میں خودکار: پہنچنے پر بندش، نکلنے پر سگنل بحال۔","w_s3":"حفاظتی ٹائمر: ہفتے کے دنوں میں 20 منٹ، جمعے کو 75 منٹ، قابلِ ترتیب۔","w_dl2":"ایپ ڈاؤن لوڈ کریں (اینڈرائیڈ APK)","w_off_t":"مسجد کے ذمہ داران","w_off_b":"ایپ میں مسجد کو موقع پر رجسٹر کریں، پھر «QR» دبائیں: چھاپنے کے لیے تیار A4 پوسٹر ایک ہی لمس میں شیئر ہو جاتا ہے۔","w_priv_t":"رازداری","w_priv_b":"نہ اکاؤنٹ، نہ اشتہارات، نہ سرور: ایپ کو انٹرنیٹ تک رسائی نہیں اور وہ کوئی ڈیٹا جمع نہیں کرتی۔","subtitle":"مسجد میں سکون","adab_reminder":"ادب کی یاد دہانی: آئیے سکون سے داخل ہوں، آواز دھیمی رکھیں اور ہر بھائی اور بہن کے خشوع کی حفاظت کریں۔","about_free":"مفت · بغیر اشتہارات · کوئی ڈیٹا جمع نہیں"},"bn":{"w_open":"Adab Masjid-এ খুলুন","w_open_hint":"আগে থেকেই ইনস্টল আছে? এই বোতাম মসজিদ সংরক্ষণ করে এবং সঙ্গে সঙ্গে বিমান মোডে যায়।","w_install_t":"এখনও অ্যাপ নেই?","w_i1":"APK (অ্যান্ড্রয়েড) ডাউনলোড করে ইনস্টল করুন।","w_i2":"একবারের সেটআপ অনুসরণ করুন (অবস্থান, অ্যাক্সেসিবিলিটি)।","w_i3":"এই QR কোড আবার স্ক্যান করুন: মসজিদ সংরক্ষিত হয়, বিমান মোড চালু হয়, পরের বার সবকিছু স্বয়ংক্রিয়।","w_dl":"অ্যাপ ডাউনলোড করুন (APK)","w_meta":"নামাজের সময় বিমান মোড: সপ্তাহের দিনে সর্বোচ্চ {dur} মিনিট, শুক্রবার সর্বোচ্চ {fri} মিনিট। ব্যাসার্ধ {r} মি।","w_default":"মসজিদ","w_h":"নামাজের সময় আপনার ফোন বিমান মোডে, কিছু না ভেবেই।","w_s1":"প্রবেশদ্বারে ক্যামেরা দিয়ে মসজিদের QR কোড স্ক্যান করুন: সঙ্গে সঙ্গে বিমান মোড।","w_s2":"পরের বার স্বয়ংক্রিয়: পৌঁছালে বন্ধ, বের হলে সিগন্যাল ফিরে আসে।","w_s3":"নিরাপত্তা টাইমার: সপ্তাহের দিনে ২০ মিনিট, শুক্রবার ৭৫ মিনিট (জুমা), পরিবর্তনযোগ্য।","w_dl2":"অ্যাপ ডাউনলোড করুন (অ্যান্ড্রয়েড APK)","w_off_t":"মসজিদ কর্তৃপক্ষ","w_off_b":"অ্যাপে স্থানে গিয়ে মসজিদ নিবন্ধন করুন, তারপর «QR» চাপুন: ছাপার উপযোগী A4 পোস্টার এক স্পর্শে শেয়ার হয়।","w_priv_t":"গোপনীয়তা","w_priv_b":"অ্যাকাউন্ট নেই, বিজ্ঞাপন নেই, সার্ভার নেই: অ্যাপের ইন্টারনেট সংযোগ নেই এবং কোনো তথ্য সংগ্রহ করে না।","subtitle":"মসজিদে প্রশান্তি","adab_reminder":"আদবের স্মরণ: আসুন শান্তভাবে প্রবেশ করি, কণ্ঠস্বর নিচু রাখি এবং প্রত্যেক ভাই ও বোনের একাগ্রতা রক্ষা করি।","about_free":"বিনামূল্যে · বিজ্ঞাপনমুক্ত · কোনো তথ্য সংগ্রহ নয়"},"fa":{"w_open":"باز کردن در Adab Masjid","w_open_hint":"از قبل نصب است؟ این دکمه مسجد را ذخیره می‌کند و بلافاصله به حالت پرواز می‌رود.","w_install_t":"هنوز برنامه را ندارید؟","w_i1":"فایل APK (اندروید) را دانلود و نصب کنید.","w_i2":"فعال‌سازی یک‌باره را انجام دهید (موقعیت مکانی، دسترس‌پذیری).","w_i3":"این کد QR را دوباره اسکن کنید: مسجد ذخیره می‌شود، حالت پرواز فعال می‌شود و در دفعات بعد همه چیز خودکار است.","w_dl":"دانلود برنامه (APK)","w_meta":"حالت پرواز در زمان نماز: حداکثر {dur} دقیقه در روزهای هفته و {fri} دقیقه روز جمعه. شعاع {r} متر.","w_default":"مسجد","w_h":"گوشی شما در زمان نماز در حالت پرواز، بدون اینکه به آن فکر کنید.","w_s1":"در ورودی، کد QR مسجد را با دوربین اسکن کنید: حالت پرواز فوری.","w_s2":"در دفعات بعد خودکار است: قطع هنگام ورود و بازگشت امواج هنگام خروج.","w_s3":"زمان‌سنج ایمنی: ۲۰ دقیقه در روزهای هفته، ۷۵ دقیقه روز جمعه، قابل تنظیم.","w_dl2":"دانلود برنامه (APK اندروید)","w_off_t":"مسئولان مسجد","w_off_b":"در برنامه، مسجد را در محل ثبت کنید و سپس «QR» را بزنید: پوستر A4 آماده چاپ با یک حرکت به اشتراک گذاشته می‌شود.","w_priv_t":"حریم خصوصی","w_priv_b":"بدون حساب، بدون تبلیغات، بدون سرور: برنامه به اینترنت دسترسی ندارد و هیچ داده‌ای جمع نمی‌کند.","subtitle":"آرامش در مسجد","adab_reminder":"یادآوری ادب: آرام وارد شویم، صدایمان را آهسته نگه داریم و خشوع همه، چه برادران و چه خواهران، را پاس بداریم.","about_free":"رایگان · بدون تبلیغات · بدون جمع‌آوری داده"},"de":{"w_open":"In Adab Masjid öffnen","w_open_hint":"Schon installiert? Diese Schaltfläche speichert die Moschee und wechselt sofort in den Flugmodus.","w_install_t":"Noch keine App?","w_i1":"APK (Android) herunterladen und installieren.","w_i2":"Einmalige Einrichtung durchführen (Standort, Bedienungshilfe).","w_i3":"Scannen Sie diesen QR-Code erneut: Die Moschee wird gespeichert, der Flugmodus schaltet sich ein, bei späteren Besuchen läuft alles automatisch.","w_dl":"App herunterladen (APK)","w_meta":"Flugmodus während des Gebets: höchstens {dur} Min. werktags, {fri} Min. freitags. Radius {r} m.","w_default":"Moschee","w_h":"Ihr Telefon im Flugmodus während des Gebets, ohne daran zu denken.","w_s1":"Scannen Sie am Eingang den QR-Code der Moschee mit der Kamera: sofort Flugmodus.","w_s2":"Bei späteren Besuchen automatisch: Trennung bei der Ankunft, Funk wieder an beim Verlassen.","w_s3":"Sicherheits-Timer: 20 Min. werktags, 75 Min. freitags (Jumu'ah), einstellbar.","w_dl2":"App herunterladen (Android-APK)","w_off_t":"Moscheeverantwortliche","w_off_b":"Erfassen Sie die Moschee in der App vor Ort und tippen Sie auf „QR“: Das druckfertige A4-Plakat wird mit einer Geste geteilt.","w_priv_t":"Datenschutz","w_priv_b":"Kein Konto, keine Werbung, kein Server: Die App hat keinen Internetzugriff und erfasst keine Daten.","subtitle":"Ruhe in der Moschee","adab_reminder":"Adab-Erinnerung: Treten wir ruhig ein, sprechen wir leise und wahren wir die Andacht jeder und jedes Einzelnen.","about_free":"Kostenlos · Werbefrei · Keine Daten erfasst"},"es":{"w_open":"Abrir en Adab Masjid","w_open_hint":"¿Ya instalada? Este botón guarda la mezquita y pasa enseguida a Modo avión.","w_install_t":"¿Aún no tiene la aplicación?","w_i1":"Descargue e instale el APK (Android).","w_i2":"Siga la activación única (ubicación, accesibilidad).","w_i3":"Vuelva a escanear este código QR: la mezquita se guarda, el Modo avión se activa y en las visitas siguientes todo es automático.","w_dl":"Descargar la aplicación (APK)","w_meta":"Modo avión durante la oración: como máximo {dur} min entre semana y {fri} min los viernes. Radio {r} m.","w_default":"Mezquita","w_h":"Su teléfono en Modo avión durante la oración, sin pensar en ello.","w_s1":"En la entrada, escanee con la cámara el código QR de la mezquita: Modo avión inmediato.","w_s2":"En las visitas siguientes es automático: corte al llegar, señales restablecidas al salir.","w_s3":"Temporizador de seguridad: 20 min entre semana, 75 min los viernes (Yumu'a), ajustable.","w_dl2":"Descargar la aplicación (APK de Android)","w_off_t":"Responsables de la mezquita","w_off_b":"En la aplicación, registre la mezquita en el lugar y pulse «QR»: el cartel A4 listo para imprimir se comparte en un gesto.","w_priv_t":"Privacidad","w_priv_b":"Sin cuenta, sin publicidad, sin servidor: la aplicación no tiene acceso a Internet y no recopila datos.","subtitle":"Serenidad en la mezquita","adab_reminder":"Recordatorio de Adab: entremos con calma, mantengamos la voz baja y preservemos el recogimiento de todas y todos.","about_free":"Gratis · Sin publicidad · Cero datos recopilados"}};
+var RTL={ar:1,ur:1,fa:1};
+function pickLang(){var s=null;try{s=localStorage.getItem("adab_lang")}catch(e){}
+ if(s&&I18N[s])return s;var n=((navigator.languages&&navigator.languages[0])||navigator.language||"fr").toLowerCase().slice(0,2);
+ if(n==="in")n="id";return I18N[n]?n:"fr";}
+function T(k){var l=document.documentElement.lang;return (I18N[l]&&I18N[l][k])||I18N.fr[k];}
+
+function render(){
+  var p=new URLSearchParams(location.search);
+  function num(k,d,min,max){var v=parseFloat(p.get(k));return isFinite(v)&&v>=min&&v<=max?v:d;}
+  var name=(p.get("name")||"").trim().slice(0,40)||T("w_default");
+  var lat=num("lat",NaN,-90,90),lon=num("lon",NaN,-180,180);
+  var r=Math.round(num("r",35,15,150)),dur=Math.round(num("dur",20,5,90)),fri=Math.round(num("fri",75,30,180));
+  document.getElementById("mosque").textContent=name;
+  document.getElementById("meta").textContent=T("w_meta").replace("{dur}",dur).replace("{fri}",fri).replace("{r}",r);
+  document.title=name+" — Adab Masjid";
+  var q=new URLSearchParams();q.set("name",name);
+  if(isFinite(lat)&&isFinite(lon)){q.set("lat",lat.toFixed(6));q.set("lon",lon.toFixed(6));}
+  q.set("r",r);q.set("dur",dur);q.set("fri",fri);
+  var open=document.getElementById("open");
+  if(/Android/i.test(navigator.userAgent)){
+    var fb=location.href.split("#")[0]+"#installer";
+    open.href="intent://zone?"+q.toString()+"#Intent;scheme=adabmasjid;package=com.adabmasjid.app;S.browser_fallback_url="+encodeURIComponent(fb)+";end";
+  }else{open.href="adabmasjid://zone?"+q.toString();}
+}
+function applyLang(l){
+  document.documentElement.lang=l;
+  document.documentElement.dir=RTL[l]?"rtl":"ltr";
+  var els=document.querySelectorAll("[data-i18n]");
+  for(var i=0;i<els.length;i++)els[i].textContent=T(els[i].getAttribute("data-i18n"));
+  document.getElementById("lang").value=l;
+  render();
+  if(!true)document.title="Adab Masjid — "+T("subtitle");
+}
+var sel=document.getElementById("lang");
+sel.addEventListener("change",function(){try{localStorage.setItem("adab_lang",sel.value)}catch(e){};applyLang(sel.value);});
+applyLang(pickLang());
+<\/script>
+</body>
+</html>
