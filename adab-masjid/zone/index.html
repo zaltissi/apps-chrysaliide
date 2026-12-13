@@ -35,28 +35,28 @@ select#lang{background:var(--card);color:var(--gold);border:1px solid var(--bord
   <div class="top"><select id="lang" aria-label="Language"><option value="fr">Français</option><option value="en">English</option><option value="ar">العربية</option><option value="tr">Türkçe</option><option value="id">Bahasa Indonesia</option><option value="ur">اردو</option><option value="bn">বাংলা</option><option value="fa">فارسی</option><option value="de">Deutsch</option><option value="es">Español</option></select></div>
   <img class="logo" src="../icon-512.png" alt="Adab Masjid">
   <h1>ADAB MASJID</h1>
-  <p class="sub" data-i18n="subtitle"></p>
+  <p class="sub" data-i18n="subtitle">Sérénité dans la mosquée</p>
 
   <div class="card">
     <p class="mosque" id="mosque"></p>
     <p class="meta" id="meta"></p>
   </div>
 
-  <a class="btn btn-main" id="open" href="#installer" data-i18n="w_open"></a>
-  <p class="small" style="text-align:center;margin:0" data-i18n="w_open_hint"></p>
+  <a class="btn btn-main" id="open" href="#installer" data-i18n="w_open">Ouvrir dans Adab Masjid</a>
+  <p class="small" style="text-align:center;margin:0" data-i18n="w_open_hint">Déjà installée ? Ce bouton enregistre la mosquée et passe tout de suite en Mode Avion.</p>
 
   <div class="card" id="installer">
-    <p style="margin-top:0"><strong data-i18n="w_install_t"></strong></p>
+    <p style="margin-top:0"><strong data-i18n="w_install_t">Pas encore l'application ?</strong></p>
     <ol>
-      <li data-i18n="w_i1"></li>
-      <li data-i18n="w_i2"></li>
-      <li data-i18n="w_i3"></li>
+      <li data-i18n="w_i1">Téléchargez et installez l'APK (Android).</li>
+      <li data-i18n="w_i2">Suivez une seule fois l'activation (localisation, accessibilité).</li>
+      <li data-i18n="w_i3">Reflashez ce QR code : la mosquée est enregistrée, le Mode Avion s'active, puis tout se fait seul aux visites suivantes.</li>
     </ol>
-    <a class="btn btn-alt" href="../adab-masjid.apk" download data-i18n="w_dl"></a>
+    <a class="btn btn-alt" href="../adab-masjid.apk" download data-i18n="w_dl">Télécharger l'application (APK)</a>
   </div>
 
-  <p class="reminder" data-i18n="adab_reminder"></p>
-  <p class="foot" data-i18n="about_free"></p>
+  <p class="reminder" data-i18n="adab_reminder">Rappel d'Adab : entrons calmement, gardons la voix basse et préservons le recueillement de chacune et chacun.</p>
+  <p class="foot" data-i18n="about_free">Gratuit · Sans publicité · Zéro donnée collectée</p>
   <p class="brand">Chrysaliide Solutions · <a href="https://wicaya.com" target="_blank" rel="noopener" style="color:#10B981;text-decoration:underline">Wicaya</a> · Powered by <a href="mailto:zaltissi@gmail.com?subject=Adab%20Masjid" style="color:#E5C158;text-decoration:underline">Zaltissi</a></p>
 </main>
 <script>
@@ -97,6 +97,6 @@ function applyLang(l){
 var sel=document.getElementById("lang");
 sel.addEventListener("change",function(){try{localStorage.setItem("adab_lang",sel.value)}catch(e){};applyLang(sel.value);});
 applyLang(pickLang());
-<\/script>
+</script>
 </body>
 </html>

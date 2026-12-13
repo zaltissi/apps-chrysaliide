@@ -35,31 +35,31 @@ select#lang{background:var(--card);color:var(--gold);border:1px solid var(--bord
   <div class="top"><select id="lang" aria-label="Language"><option value="fr">Français</option><option value="en">English</option><option value="ar">العربية</option><option value="tr">Türkçe</option><option value="id">Bahasa Indonesia</option><option value="ur">اردو</option><option value="bn">বাংলা</option><option value="fa">فارسی</option><option value="de">Deutsch</option><option value="es">Español</option></select></div>
   <img class="logo" src="icon-512.png" alt="Adab Masjid">
   <h1>ADAB MASJID</h1>
-  <p class="sub" data-i18n="subtitle"></p>
+  <p class="sub" data-i18n="subtitle">Sérénité dans la mosquée</p>
 
   <div class="card">
-    <p style="margin-top:0"><strong data-i18n="w_h"></strong></p>
+    <p style="margin-top:0"><strong data-i18n="w_h">Le téléphone en Mode Avion pendant la prière, sans y penser.</strong></p>
     <ol>
-      <li data-i18n="w_s1"></li>
-      <li data-i18n="w_s2"></li>
-      <li data-i18n="w_s3"></li>
+      <li data-i18n="w_s1">À l'entrée, flashez le QR code de la mosquée avec l'appareil photo : Mode Avion immédiat.</li>
+      <li data-i18n="w_s2">Aux visites suivantes, c'est automatique : coupure à l'arrivée, ondes rétablies à la sortie.</li>
+      <li data-i18n="w_s3">Minuterie de sécurité : 20 min en semaine, 75 min le vendredi (Jumu'ah), réglables.</li>
     </ol>
   </div>
 
-  <a class="btn btn-main" href="adab-masjid.apk" download data-i18n="w_dl2"></a>
+  <a class="btn btn-main" href="adab-masjid.apk" download data-i18n="w_dl2">Télécharger l'application (APK Android)</a>
 
   <div class="card">
-    <p style="margin-top:0"><strong data-i18n="w_off_t"></strong></p>
-    <p class="meta" data-i18n="w_off_b"></p>
+    <p style="margin-top:0"><strong data-i18n="w_off_t">Responsables de mosquée</strong></p>
+    <p class="meta" data-i18n="w_off_b">Dans l'application, enregistrez la mosquée sur place, puis touchez « QR » : l'affiche A4 prête à imprimer se partage en un geste.</p>
   </div>
 
   <div class="card">
-    <p style="margin-top:0"><strong data-i18n="w_priv_t"></strong></p>
-    <p class="meta" data-i18n="w_priv_b"></p>
+    <p style="margin-top:0"><strong data-i18n="w_priv_t">Confidentialité</strong></p>
+    <p class="meta" data-i18n="w_priv_b">Pas de compte, pas de publicité, pas de serveur : l'application n'a pas accès à Internet et ne collecte aucune donnée.</p>
   </div>
 
-  <p class="reminder" data-i18n="adab_reminder"></p>
-  <p class="foot" data-i18n="about_free"></p>
+  <p class="reminder" data-i18n="adab_reminder">Rappel d'Adab : entrons calmement, gardons la voix basse et préservons le recueillement de chacune et chacun.</p>
+  <p class="foot" data-i18n="about_free">Gratuit · Sans publicité · Zéro donnée collectée</p>
   <p class="brand">Chrysaliide Solutions · <a href="https://wicaya.com" target="_blank" rel="noopener" style="color:#10B981;text-decoration:underline">Wicaya</a> · Powered by <a href="mailto:zaltissi@gmail.com?subject=Adab%20Masjid" style="color:#E5C158;text-decoration:underline">Zaltissi</a></p>
 </main>
 <script>
@@ -83,6 +83,6 @@ function applyLang(l){
 var sel=document.getElementById("lang");
 sel.addEventListener("change",function(){try{localStorage.setItem("adab_lang",sel.value)}catch(e){};applyLang(sel.value);});
 applyLang(pickLang());
-<\/script>
+</script>
 </body>
 </html>
