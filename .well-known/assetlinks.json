@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "com.adabmasjid.app",
+    "sha256_cert_fingerprints": ["74:38:02:52:BA:ED:31:E2:7C:9D:61:EF:25:B8:52:39:36:45:F2:C2:F7:49:17:07:83:51:4C:82:87:01:6D:51"]
+  }
+}]
